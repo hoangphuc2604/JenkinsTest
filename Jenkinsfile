@@ -15,7 +15,7 @@ pipeline {
 
     stage('Deploy') {
       steps {
-        echo 'Trien khai len server hoan tat!'
+        bat 'ech00 "In ra loi"'
       }
     }
 
